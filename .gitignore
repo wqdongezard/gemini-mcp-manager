@@ -1,0 +1,25 @@
+# Secrets and runtime state
+.env
+.env.*
+!.env.example
+CREDENTIALS.txt
+state/
+vendor/
+service.log
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Build output
+*.exe
+publish/
+
+# Editor
+.vs/
+*.user
