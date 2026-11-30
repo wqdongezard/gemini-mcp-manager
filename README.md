@@ -48,7 +48,7 @@ OAuth 网关 (server-control-mcp, 127.0.0.1:18767)
 ## 安装
 
 ```powershell
-git clone <this-repo> D:\Code\gemini-mcp
+git clone https://github.com/wqdongezard/gemini-mcp-manager.git D:\Code\gemini-mcp
 cd D:\Code\gemini-mcp
 powershell -ExecutionPolicy Bypass -File .\setup.ps1
 ```
